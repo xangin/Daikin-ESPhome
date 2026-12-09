@@ -38,7 +38,7 @@
 | FTXM**XVLT | 壁掛 | S21 mini? | - |
 | FTXM41/60RVLT | 壁掛 | S21 | - |
 | FTXM**VVLT | 壁掛 | S21 mini | - |
-| FTXM**ZVLT | 壁掛 | S21 mini | VCC在Pin1! |
+| FTXM**ZVLT | 壁掛 | S21 mini | - |
 | FTXV28SAVLT | 壁掛 | S403 | - |
 | FTXV41/50/60/71ZVLT | 壁掛 | S403 mini | - |
 | FTXV22/28/36UVLT | 壁掛 | S403  | - |
