@@ -58,7 +58,12 @@
 | FDXV**RVLT | 吊隱 | S21 | - |
 | CDXS**DVMT | 吊隱 | S21 | - |
 
+
+### 以下網站僅供參考，不保證
 如不在表內，也能在此網站搜尋: [https://www.faikin.au/zh/pages/compatibility-and-cable-selection-database](https://www.faikin.au/zh/pages/compatibility-and-cable-selection-database)
+
+
+
 
 ### 台灣型號常見有以下四種接頭形式:
 
