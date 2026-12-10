@@ -39,10 +39,11 @@
 | FTXM41/60RVLT | 壁掛 | S21 | - |
 | FTXM**VVLT | 壁掛 | S21 mini | - |
 | FTXM**ZVLT | 壁掛 | S21 mini | - |
+| FTXM71SVLT | 壁掛 | S403 mini | - |
 | FTXV28SAVLT | 壁掛 | S403 | - |
 | FTXV41/50/60/71ZVLT | 壁掛 | S403 mini | - |
 | FTXV22/28/36UVLT | 壁掛 | S403  | - |
-| FTXV41/50/60/71UVLT | 壁掛 | S403 mini  | - |
+| FTXV40/41/50/60/71UVLT | 壁掛 | S403 mini  | - |
 | FTXV36RVLT | 壁掛 | S21 | - |
 | FTHF41/50/60/71VAVLT | 壁掛 | S403 mini | - |
 | FTHF20/28/30VAVLT | 壁掛 | S403| - |
